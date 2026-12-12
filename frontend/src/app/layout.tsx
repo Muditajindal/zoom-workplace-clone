@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ConnectMeet | Video Conferencing",
+  title: "Zoom Workplace | Video Conferencing",
   description:
-    "ConnectMeet — Start, join, and schedule video meetings with real-time WebRTC collaboration.",
+    "Zoom Workplace — Start, join, and schedule video meetings with real-time WebRTC collaboration.",
 };
 
 export default function RootLayout({

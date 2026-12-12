@@ -1197,7 +1197,7 @@ export default function MeetingRoomClient({ meetingId }: { meetingId: string }) 
       <main className="flex min-h-screen items-center justify-center bg-[#1A1A1E] text-white">
         <div className="text-center">
           <div className="mx-auto mb-4 h-9 w-9 animate-spin rounded-full border-4 border-white/15 border-t-[#0E72ED]" />
-          <p className="text-sm text-white/70">Loading ConnectMeet room...</p>
+          <p className="text-sm text-white/70">Loading Zoom Workplace room...</p>
         </div>
       </main>
     );
@@ -1237,7 +1237,7 @@ export default function MeetingRoomClient({ meetingId }: { meetingId: string }) 
             <BrandLogo size={36} />
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-[#62A4FF]">
-                ConnectMeet Room
+                Zoom Workplace Room
               </p>
               <h1 className="text-lg font-bold text-white">{meeting.title}</h1>
             </div>
@@ -1302,7 +1302,7 @@ export default function MeetingRoomClient({ meetingId }: { meetingId: string }) 
           <Link href="/" className="flex shrink-0 items-center gap-2">
             <BrandLogo size={30} />
             <span className="hidden text-sm font-bold tracking-tight sm:inline">
-              ConnectMeet
+              Zoom Workplace
             </span>
           </Link>
 
